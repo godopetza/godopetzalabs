@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>— — · / — — — / — · · / — — — / · — — · / ·</title>
+<meta name="robots" content="noindex">
+<style>
+  html,body{margin:0;height:100%;background:#0B0B0D;color:#F4F1EA;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px;box-sizing:border-box}
+  .m{font-size:clamp(22px,5vw,44px);letter-spacing:.12em;color:#FFD400}
+  .m span{opacity:0;animation:on .2s forwards}
+  p{margin-top:42px;font-size:clamp(14px,2.4vw,18px);letter-spacing:.14em;color:#B9B3A6;text-transform:uppercase;line-height:1.8}
+  @keyframes on{to{opacity:1}}
+</style>
+</head>
+<body>
+<main>
+  <div class="m" id="m"></div>
+  <p>You found the first one.<br>Keep your answer. Keep watching.</p>
+</main>
+<script>
+  const s = "— — ·   — — —   — · ·   — — —   · — — ·   ·";
+  const m = document.getElementById("m");
+  [...s].forEach((c, i) => { const e = document.createElement("span"); e.textContent = c; e.style.animationDelay = (i * 0.06) + "s"; m.appendChild(e); });
+</script>
+</body>
+</html>
